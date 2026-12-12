@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-research"
+version = "0.1.0"
+description = "Collect public YouTube metadata and transcripts with a citation attached to every value."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ravi Shanker Chaturvedi" }]
+requires-python = ">=3.10"
+keywords = ["youtube-research", "youtube-scraping", "transcripts", "video-metadata", "channel-research", "provenance", "citations", "yt-dlp", "ai-agents", "hermes-skill", "cli", "public-data"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Multimedia :: Video",
+]
+dependencies = ["yt-dlp>=2024.1.0", "youtube-transcript-api>=0.6.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/Ravishankerchaturvedi/youtube-research"
+Issues = "https://github.com/Ravishankerchaturvedi/youtube-research/issues"
+
+[project.scripts]
+youtube-research = "youtube_research.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["youtube_research*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

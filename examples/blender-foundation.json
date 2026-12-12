@@ -1,0 +1,62 @@
+{
+  "kind": "video",
+  "input": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+  "metadata": {
+    "id": {
+      "value": "aqz-KE-bpKQ",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "id"
+    },
+    "title": {
+      "value": "Big Buck Bunny 60fps 4K - Official Blender Foundation Short Film",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "title"
+    },
+    "description": {
+      "value": "UHD High Frame rate version of the iconic short film by Blender, Big Buck Bunny. More info:  https://studio.blender.org/projects/big-buck-bunny/\n\nLearn more about this UHD high frame-rate version at: http://bbb3d.renderfarming.net",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "description"
+    },
+    "channel": {
+      "value": "Blender",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "channel"
+    },
+    "channel_id": {
+      "value": "UCSMOQeBJ2RAnuFungnQOxLg",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "channel_id"
+    },
+    "uploader": {
+      "value": "Blender",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "uploader"
+    },
+    "upload_date": {
+      "value": "20141110",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "upload_date"
+    },
+    "duration": {
+      "value": 635,
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "duration"
+    },
+    "view_count": {
+      "value": 23680446,
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "view_count"
+    },
+    "like_count": {
+      "value": 110906,
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "like_count"
+    },
+    "webpage_url": {
+      "value": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "source_url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+      "field": "webpage_url"
+    }
+  },
+  "transcript": []
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "video",
+  "input": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+  "metadata": {
+    "id": {
+      "value": "jNQXAC9IVRw",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "id"
+    },
+    "title": {
+      "value": "Me at the zoo",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "title"
+    },
+    "description": {
+      "value": "Microplastics are accumulating in human brains at an alarming rate\nhttps://www.youtube.com/watch?v=0PT5c1z3LL8\n\n“Nanoplastics and Human Health” with Matthew J Campen, PhD, MSPH\nhttps://www.youtube.com/watch?v=RRBN_4L09Mg\n\n00:00 Intro\n00:05 The cool thing\n00:17 End",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "description"
+    },
+    "channel": {
+      "value": "jawed",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "channel"
+    },
+    "channel_id": {
+      "value": "UC4QobU6STFB0P71PMvOGN5A",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "channel_id"
+    },
+    "uploader": {
+      "value": "jawed",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "uploader"
+    },
+    "upload_date": {
+      "value": "20050424",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "upload_date"
+    },
+    "duration": {
+      "value": 19,
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "duration"
+    },
+    "view_count": {
+      "value": 450973160,
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "view_count"
+    },
+    "like_count": {
+      "value": 20178335,
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "like_count"
+    },
+    "webpage_url": {
+      "value": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "source_url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+      "field": "webpage_url"
+    }
+  },
+  "transcript": []
+}
