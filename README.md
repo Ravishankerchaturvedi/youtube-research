@@ -7,8 +7,6 @@
 
 **Research public YouTube videos and channels with a citation attached to every returned value.**
 
-Part #02 of the Influence Engine parts series (Watch step).
-
 ## Problem
 
 Video research is easy to copy and hard to trust: a title, count, or transcript
